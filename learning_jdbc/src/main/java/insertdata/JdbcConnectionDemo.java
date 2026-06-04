@@ -10,7 +10,7 @@ public class JdbcConnectionDemo {
 			Class.forName("org.postgresql.Driver");//load driver
 			String url="jdbc:postgresql://localhost:5432/postgres?user=postgres&password=root";//establish connection
 			Connection c=DriverManager.getConnection(url);//connection created
-			String sql="insert into stdinfo values(2,'Abdul Rahman',false,'2005-10-29')";//prepare sql statement
+			String sql="insert into stdinfo values(3,'Abdul Rahman',false,'2005-10-29')";//prepare sql statement
 			Statement statement=c.createStatement();
 			int res=statement.executeUpdate(sql);
 			c.close();
